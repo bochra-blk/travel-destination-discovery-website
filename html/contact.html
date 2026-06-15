@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f9f9f9;
+        color: #333;
+    }
+
+    .contact-container {
+        max-width: 600px;
+        padding: 20px;
+        text-align: center;
+        position:absolute;
+        top: 150px;
+        left: 350px;
+        background:linear-gradient(to top, rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%) ;
+        border-radius: 10px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+        font-size: 2em;
+        margin-bottom: 30px;
+        color: #fff;
+    }
+
+    .social-links {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 30px;
+    }
+
+    .social-links a {
+        display: inline-block;
+        margin: 0 10px;
+        font-size: 1.5em;
+        color: #fff;
+        transition: color 0.3s;
+    }
+
+    .social-links a:hover {
+        color: #fff;
+    }
+
+    .email-contact {
+        font-size: 1.2em;
+        color: #fff;
+    }
+
+    header {
+        background-image: url('../images/pexels-alex-andrews-271121-821754.jpg');
+        background-size: cover;
+        background-position: center;
+        height: 100vh;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: #ff7200;
+        text-align: center;
+        padding: 0 20px;
+    }
+
+    header h1 {
+        font-size: 48px;
+        right: 90px;
+        margin-bottom: 20px;
+        margin-top: 100px;
+    }
+
+    header p {
+        font-size: 18px;
+        margin-bottom: 40px;
+    }
+
+    main {
+        padding: 40px;
+        text-align: center;
+    }
+
+    main h2 {
+        font-size: 36px;
+        margin-bottom: 20px;
+    }
+
+    .header-links {
+        display: flex;
+        gap: 20px;
+        justify-content: flex-end;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+    }
+
+    .header-links a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 18px;
+        transition: color 0.3s;
+        position: relative;
+        padding: 5px 10px;
+    }
+
+    .header-links a::before {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 2px;
+        background-color: #ff7e5f;
+        bottom: -5px;
+        left: 0;
+        transform: scaleX(0);
+        transition: transform 0.3s;
+    }
+
+    .header-links a:hover {
+        color: #ff7e5f;
+    }
+
+    .header-links a:hover::before {
+        transform: scaleX(1);
+    }
+
+    .btn a {
+        color: #ffff;
+
+    }
+
+    .sabozo {
+
+
+        color: #fff;
+        font-family: 'Pacifico', cursive;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        transform: rotate(-2deg);
+        transition: transform 0.5s;
+        position: absolute;
+        top: 20px;
+        left: 20px;
+
+    }
+
+    .sabozo:hover {
+        transform: rotate(5deg);
+        font-weight: bold;
+        font-style: italic;
+        color: #ff7e5f;
+    }
+
+    .hello {
+        position: relative;
+        padding: 310px;
+
+    }
+    </style>
+</head>
+
+<body>
+    <header>
+
+
+        <div class="header-content">
+            <div class="sabozo">Sabozo</div>
+        </div>
+        <div class="header-links">
+            <a href="../index2.html">Home</a>
+            <a href="../html/contact.html                                                                                                                            ">Contact</a>
+            <a href="../html/about.html">About</a>
+        </div>
+
+
+        <div class="overlay">
+
+            <div class="contact-container">
+                <h1>Contact Us</h1>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/yourtravelingpage" target="_blank" rel="noopener noreferrer" title="Facebook"><i
+                            class="fab fa-facebook-square"></i></a>
+                    <a href="https://www.instagram.com/yourtravelingpage" target="_blank" rel="noopener noreferrer" title="Instagram"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://twitter.com/yourtravelingpage" target="_blank" rel="noopener noreferrer" title="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+                <p class="email-contact">For inquiries and support, contact us at:<a href="https://mail.google.com/mail/u/0/#inbox"> sabozo.travel@gmail.com</a></p>
+            </div>
+        </div>
+    </header>
+
+</body>
+
+</html>

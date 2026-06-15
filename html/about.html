@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f9f9f9;
+    }
+      .header-links {
+          display: flex;
+          gap: 20px;
+          justify-content: flex-end;
+          position: absolute;
+          top: 20px;
+          right: 20px;
+      }
+
+      .header-links a {
+          color: #000;
+          text-decoration: none;
+          font-size: 18px;
+          transition: color 0.3s;
+          position: relative;
+          padding: 5px 10px;
+      }
+
+      .header-links a::before {
+          content: "";
+          position: absolute;
+          width: 100%;
+          height: 2px;
+          background-color: #ff7e5f;
+          bottom: -5px;
+          left: 0;
+          transform: scaleX(0);
+          transition: transform 0.3s;
+      }
+
+      .header-links a:hover {
+          color: #ff7e5f;
+      }
+
+      .header-links a:hover::before {
+          transform: scaleX(1);
+      }
+
+      .btn a {
+          color: #000;
+
+      }
+
+      .sabozo {
+
+
+          color: #ff7200;
+          font-family: 'Pacifico', cursive;
+          letter-spacing: 2px;
+          text-transform: uppercase;
+          transform: rotate(-2deg);
+          transition: transform 0.5s;
+          position: absolute;
+          top: 20px;
+          left: 20px;
+
+      }
+      
+     
+      .sabozo:hover {
+          transform: rotate(5deg);
+          font-weight: bold;
+          font-style: italic;
+          color: #ff7e5f;
+      }
+    main {
+        padding: 40px;
+        text-align: center;
+    }
+
+    .h2 {text-align:center;
+        position: relative;
+        font-size: 36px;
+        margin-bottom: 20px;
+    }
+    .about-content {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        margin-top: 40px;
+    }
+
+    .about-text {
+        max-width: 600px;
+        text-align: left;
+    }
+
+    .about-text h3 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .about-text p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .about-image {
+        width: 400px;
+        height: 300px;
+        background-image: url('../images/about.jpg');
+        background-size: cover;
+        background-position: center;
+        border-radius: 10px;
+    }
+    </style>
+</head>
+
+<body>
+  <header>
+  <div class="header-content">
+      <div class="sabozo">SABOZO</div>
+  </div>
+  <div class="header-links">
+      <a href="../index2.html">Home</a>
+      <a href="../html/contact.html                                                                                                                            ">Contact</a>
+      <a href="../html/about.html">About</a>
+  </div>
+  </header>
+  <br>
+    <div class="main">
+        <h2>About Us</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Your Gateway to the World</h3>
+                <p>At our travelwebsite "Sabozo", we are dedicated to helping you explore and discover the world in the
+                    most
+                    memorable way possible. Whether you're a seasoned traveler or embarking on your first adventure, we
+                    provide personalized services to make your journey seamless and unforgettable.</p>
+                <p>Our team of experienced travel experts is committed to understanding your preferences and interests
+                    to curate bespoke travel experiences that cater to your desires. From exotic getaways to cultural
+                    immersions, we are here to guide you every step of the way.</p>
+            </div>
+            <div class="about-image"></div>
+        </div>
+    </div>
+</body>
+
+</html>

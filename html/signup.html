@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .open-login {
+            width: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="maine">
+        <div class="navbar">
+            <div class="icon">
+                <h2 class="logo">SABOZO</h2>
+            </div>
+            <div class="menu">
+                <ul>
+                    <li><a href="../index2.html">HOME</a></li>
+                    <li><a href="../html/about.html">ABOUT US</a></li>
+                    <li><a href="../html/contact.html                                                                                                                            ">CONTACT</a></li>
+                </ul>
+            </div>
+            <button type="button" class="bnt open-login" onclick="document.getElementById('login-form').style.display='block'">Login</button>
+        </div>
+        <div id='login-form' class='login-page'>
+            <div class="form-box">
+                <div class="button-box">
+                    <div id="btn">
+                    </div>
+                    <button type='button' onclick="login()" class="toggle-btn">Login</button>
+                    <button type='button' onclick="register()" class="toggle-btn">Register</button>
+                </div>
+                <form id="login" class="input-group-login" method="POST" action="login.php">
+                    <input type="text" class="input-field" name="email" placeholder="Enter your email" required>
+                    <input type="password" class="input-field" name="password" placeholder="Enter your password" required>
+                    <label class="check-box-label"><input type="checkbox" class="check-box" name="remember" id="remember" title="Remember password"> <span>Remember password</span></label>
+                    <button type="submit" name="login" class="submit-btn">Login</button>
+                </form>
+                <form id="register" class="input-group-register" method="POST" action="signup.php">
+                    <input type="text" class="input-field" name="name" placeholder="Enter your name" required>
+                    <input type="email" class="input-field" name="email" placeholder="Enter your email" required>
+                    <input type="password" class="input-field" name="password" placeholder="Enter your password" required>
+                    <label class="check-box-label"><input type="checkbox" class="check-box" name="terms" id="terms" title="I agree all the terms and conditions"> <span>I agree all the terms and conditions</span></label>
+                    <button type="submit" name="register" class="submit-btn">Register</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script>
+        var x = document.getElementById("login");
+        var y = document.getElementById("register");
+        var z = document.getElementById("btn");
+
+        function register() {
+            x.style.left = "-400px";
+            y.style.left = "50px";
+            z.style.left = "110px";
+        }
+
+        function login() {
+            x.style.left = "50px";
+            y.style.left = "450px";
+            z.style.left = "0px";
+        }
+    </script>
+    <script>
+        var modal = document.getElementById('login-form');
+        window.onclick = function (event) {
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>
